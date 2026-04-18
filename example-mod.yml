@@ -28,7 +28,7 @@ changelog: |
 
 # Meta info
 license: MIT
-gameVersionId: "12116141"
+gameVersionId: '12116141'
 tags:
   - ui
   - utility
