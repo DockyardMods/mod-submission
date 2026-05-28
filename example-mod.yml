@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/DockyardMods/the-dockyard/refs/heads/main/schemas/mod-manifest.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/DockyardMods/dockyardmods/main/packages/core/schemas/mod-manifest.schema.json
 manifestVersion: 1
 
 # Core
